@@ -10,6 +10,9 @@ const rateLimit   = require('express-rate-limit')
 const app  = express()
 const PORT = process.env.PORT || 3001
 
+// Trust the first proxy (required on Render/Railway/Heroku etc.)
+app.set('trust proxy', 1)
+
 // ─── Middleware ────────────────────────────────────────────────────────────────
 
 app.use(express.json({ limit: '16kb' }))
