@@ -1,0 +1,152 @@
+.section { background: var(--ivory); }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+.info .heading-serif { margin-bottom: 1.25rem; }
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+  list-style: none;
+  padding: 0;
+}
+
+.details li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.detailIcon {
+  width: 22px;
+  height: 22px;
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: block;
+}
+
+.detailIcon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.details strong {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin-bottom: 0.2rem;
+}
+
+.details p {
+  font-size: 0.9rem;
+  color: var(--mid-gray);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.infoImg {
+  margin-top: 2.5rem;
+  overflow: hidden;
+}
+
+.infoImg img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+
+.formWrap {
+  background: var(--white);
+  padding: 3rem;
+  box-shadow: var(--shadow);
+}
+
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: 1fr; gap: 3rem; }
+}
+
+@media (max-width: 640px) {
+  .formWrap { padding: 2rem 1.5rem; }
+}
+
+/* ─── Email link ─────────────────────────── */
+.emailLink {
+  color: var(--gold);
+  transition: color var(--transition);
+}
+.emailLink:hover { color: #b8915a; }
+
+/* ─── Social ─────────────────────────────── */
+.social { margin-bottom: 2rem; }
+
+.socialLabel {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mid-gray);
+  margin-bottom: 0.85rem;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.socialBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid var(--light-gray);
+  padding: 0.55rem 1rem;
+  border-radius: 2px;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+  cursor: pointer;
+}
+
+.socialBtn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.socialBtn:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+.socialBtnDisabled {
+  opacity: 0.45;
+  cursor: default;
+  pointer-events: none;
+}
+
+.comingSoon {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--light-gray);
+  color: var(--mid-gray);
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+  margin-left: 0.15rem;
+}

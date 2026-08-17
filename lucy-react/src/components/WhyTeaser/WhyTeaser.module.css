@@ -1,0 +1,47 @@
+.section {
+  position: relative;
+  padding: 8rem 0;
+  overflow: hidden;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+}
+
+.bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(10,18,38,0.88) 0%,
+    rgba(10,18,38,0.65) 60%,
+    rgba(10,18,38,0.32) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.text {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.8;
+  margin: 1.25rem 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .section { padding: 5rem 0; }
+  .overlay {
+    background: rgba(10,18,38,0.75);
+  }
+}

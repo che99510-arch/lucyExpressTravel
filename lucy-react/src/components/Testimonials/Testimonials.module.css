@@ -1,0 +1,41 @@
+.section { background: var(--white); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.card {
+  border-top: 1px solid var(--light-gray);
+  padding-top: 2rem;
+}
+
+.stars {
+  color: var(--gold);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.text {
+  font-family: var(--ff-serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--charcoal);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.author {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mid-gray);
+}
+
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: 1fr; max-width: 600px; margin: 0 auto; }
+}

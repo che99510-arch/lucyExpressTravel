@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUCY — Luxury Travel Planning</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">LUCY</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="nav__link active">Home</a></li>
+        <li><a href="services.html" class="nav__link">Travel Agent Services</a></li>
+        <li><a href="why.html" class="nav__link">Why Have a Travel Agent</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--gold nav__cta">Start Your Journey</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=1800&auto=format&fit=crop&q=80" alt="Paris at dusk" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content reveal">
+      <p class="hero__eyebrow">Your Personal Travel Advisor</p>
+      <h1 class="hero__title">Your Journey Begins<br /><em>with Lucy</em></h1>
+      <p class="hero__sub">Personalized travel planning designed around the way<br />you want to experience the world.</p>
+      <div class="hero__actions">
+        <a href="contact.html" class="btn btn--gold">Start Your Journey</a>
+        <a href="services.html" class="btn btn--outline">Explore Our Services</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro section">
+    <div class="container intro__grid">
+      <div class="intro__img-wrap reveal">
+        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=900&auto=format&fit=crop&q=80" alt="Luxury travel" class="intro__img" />
+        <div class="intro__badge">
+          <span class="intro__badge-num">10+</span>
+          <span class="intro__badge-text">Years of Travel Expertise</span>
+        </div>
+      </div>
+      <div class="intro__text reveal">
+        <p class="label">About Lucy</p>
+        <h2 class="heading-serif">Travel Crafted Around <em>You</em></h2>
+        <p class="body-text">I'm Lucy — a dedicated travel advisor with a passion for curating unforgettable journeys across Europe and America. From the sun-drenched shores of the Amalfi Coast to the glittering skyline of New York City, I design travel experiences that reflect your personal style, preferences, and dreams.</p>
+        <p class="body-text">With deep destination knowledge, exclusive access to premium suppliers, and a genuine love for the art of travel, I take care of every detail so you can focus entirely on the experience.</p>
+        <a href="why.html" class="btn btn--navy">Why Work With a Travel Advisor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS STRIP -->
+  <section class="destinations">
+    <div class="destinations__track">
+      <span>Paris</span><span>·</span>
+      <span>Rome</span><span>·</span>
+      <span>Santorini</span><span>·</span>
+      <span>New York</span><span>·</span>
+      <span>Venice</span><span>·</span>
+      <span>Amalfi Coast</span><span>·</span>
+      <span>Hawaii</span><span>·</span>
+      <span>Barcelona</span><span>·</span>
+      <span>Swiss Alps</span><span>·</span>
+      <span>Miami</span><span>·</span>
+      <span>Prague</span><span>·</span>
+      <span>Iceland</span><span>·</span>
+      <span>Paris</span><span>·</span>
+      <span>Rome</span><span>·</span>
+      <span>Santorini</span><span>·</span>
+      <span>New York</span><span>·</span>
+      <span>Venice</span><span>·</span>
+      <span>Amalfi Coast</span><span>·</span>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="services-preview section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="label">What We Offer</p>
+        <h2 class="heading-serif">Travel Experiences We Arrange</h2>
+        <p class="section-sub">From ocean voyages to mountain retreats — every service is handled with precision and care.</p>
+      </div>
+      <div class="services-grid">
+        <a href="services.html#cruises" class="service-card reveal">
+          <div class="service-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1548574505-5e239809ee19?w=800&auto=format&fit=crop&q=80" alt="Cruises" />
+          </div>
+          <div class="service-card__body">
+            <h3>Cruises</h3>
+            <p>Luxury and river cruises across the Mediterranean, Caribbean, and beyond.</p>
+            <span class="link-arrow">Learn More →</span>
+          </div>
+        </a>
+        <a href="services.html#resorts" class="service-card reveal">
+          <div class="service-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&auto=format&fit=crop&q=80" alt="All-Inclusive Resorts" />
+          </div>
+          <div class="service-card__body">
+            <h3>All-Inclusive Resorts</h3>
+            <p>Handpicked resorts where everything is taken care of from arrival to departure.</p>
+            <span class="link-arrow">Learn More →</span>
+          </div>
+        </a>
+        <a href="services.html#weddings" class="service-card reveal">
+          <div class="service-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&auto=format&fit=crop&q=80" alt="Destination Weddings" />
+          </div>
+          <div class="service-card__body">
+            <h3>Destination Weddings & Honeymoons</h3>
+            <p>Romantic celebrations and honeymoons planned in the world's most beautiful settings.</p>
+            <span class="link-arrow">Learn More →</span>
+          </div>
+        </a>
+        <a href="services.html#packages" class="service-card reveal">
+          <div class="service-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&auto=format&fit=crop&q=80" alt="Flight & Hotel Packages" />
+          </div>
+          <div class="service-card__body">
+            <h3>Flight & Hotel Packages</h3>
+            <p>Seamlessly bundled flights and curated accommodations for effortless travel.</p>
+            <span class="link-arrow">Learn More →</span>
+          </div>
+        </a>
+        <a href="services.html#tours" class="service-card reveal">
+          <div class="service-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=800&auto=format&fit=crop&q=80" alt="Tours & Activities" />
+          </div>
+          <div class="service-card__body">
+            <h3>Tours & Activities</h3>
+            <p>Guided experiences and curated local activities that bring every destination to life.</p>
+            <span class="link-arrow">Learn More →</span>
+          </div>
+        </a>
+        <a href="services.html#transport" class="service-card reveal">
+          <div class="service-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&auto=format&fit=crop&q=80" alt="Transportation" />
+          </div>
+          <div class="service-card__body">
+            <h3>Transportation</h3>
+            <p>Private transfers, rail journeys, and luxury ground transport arranged with precision.</p>
+            <span class="link-arrow">Learn More →</span>
+          </div>
+        </a>
+      </div>
+      <div class="section-cta reveal">
+        <a href="services.html" class="btn btn--navy">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY LUCY TEASER -->
+  <section class="why-teaser">
+    <div class="why-teaser__bg">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1800&auto=format&fit=crop&q=80" alt="Luxury hotel" />
+      <div class="why-teaser__overlay"></div>
+    </div>
+    <div class="container why-teaser__content reveal">
+      <p class="label label--light">The Lucy Advantage</p>
+      <h2 class="heading-serif heading-serif--light">Why Work With a<br /><em>Travel Advisor?</em></h2>
+      <p class="why-teaser__text">Planning travel on your own can mean hours of research, missed deals, and costly mistakes. Lucy handles everything — so your only job is to enjoy the journey.</p>
+      <a href="why.html" class="btn btn--gold">Discover the Difference</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="label">Client Stories</p>
+        <h2 class="heading-serif">What Travelers Say</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial reveal">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Lucy arranged our entire Italian honeymoon and it was flawless. Every hotel, every transfer, every dinner reservation — she thought of everything we didn't know to ask for."</p>
+          <p class="testimonial__author">— Sophie & James, London</p>
+        </div>
+        <div class="testimonial reveal">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"I've booked travel online for years and always ended up stressed. Working with Lucy was a completely different experience — professional, personal, and genuinely exceptional."</p>
+          <p class="testimonial__author">— Michael T., New York</p>
+        </div>
+        <div class="testimonial reveal">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Our Mediterranean cruise was beyond what I could have imagined. Lucy knew exactly which cabin category, which excursions, and which nights to splurge on fine dining."</p>
+          <p class="testimonial__author">— Claire & Robert, Boston</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner section">
+    <div class="container cta-banner__inner reveal">
+      <div class="cta-banner__text">
+        <h2 class="heading-serif">Ready to Start Planning<br /><em>Your Next Journey?</em></h2>
+        <p>Reach out today and let's start designing a trip that's perfectly yours.</p>
+      </div>
+      <a href="contact.html" class="btn btn--gold">Start Your Journey</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">LUCY</span>
+        <p>Your personal travel advisor for premium European and American travel experiences.</p>
+      </div>
+      <div class="footer__nav">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Travel Agent Services</a></li>
+          <li><a href="why.html">Why Have a Travel Agent</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Get In Touch</h4>
+        <p><a href="contact.html">Send a Message</a></p>
+        <p>Available Monday – Friday<br />9:00 AM – 6:00 PM EST</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 LUCY Travel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
