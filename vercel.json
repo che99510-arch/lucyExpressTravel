@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd lucy-react && npm install && npm run build",
+  "outputDirectory": "lucy-react/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
