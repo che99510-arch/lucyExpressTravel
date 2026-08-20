@@ -72,7 +72,7 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
 
   try {
     await resend.emails.send({
-      from:    'Lucy Contact Form <onboarding@resend.dev>',
+      from:    'Lucy Contact Form <noreply@lucyexpresstravel.org>',
       to:      process.env.RECIPIENT_EMAIL || 'lucyexpresstravel@gmail.com',
       replyTo: safeEmail,
       subject: 'New Contact Request — Lucy Express Travel',
