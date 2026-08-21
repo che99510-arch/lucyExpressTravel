@@ -72,8 +72,8 @@ export default function Footer() {
         <div className={styles.contact}>
           <h4>Get In Touch</h4>
           <p>
-            <a href="tel:+15842222411" className={styles.phoneLink}>
-              +1 (584) 222-2411
+            <a href="tel:+16098946852" className={styles.phoneLink}>
+              +1 (609) 894-6852
             </a>
           </p>
           <p>
