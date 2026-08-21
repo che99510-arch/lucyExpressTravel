@@ -55,8 +55,8 @@ export default function Contact() {
                 <div>
                   <strong>Phone</strong>
                   <p>
-                    <a href="tel:+15842222411" className={styles.emailLink}>
-                      +1 (584) 222-2411
+                    <a href="tel:+16098946852" className={styles.emailLink}>
+                      +1 (609) 894-6852
                     </a>
                   </p>
                 </div>
